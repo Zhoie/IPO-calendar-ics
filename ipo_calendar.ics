@@ -2,119 +2,131 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261119
-DESCRIPTION:Company : Zeno42 Inc.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: ZENO
-UID:77edd432-f8be-415e-b0e5-5c45e61e0a93@77ed.org
+DTSTART;VALUE=DATE:20261130
+DESCRIPTION:Company : Suke Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:bb0b707e-d2fa-426a-94c8-7cb386844fd4@bb0b.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261202
+DESCRIPTION:Company : Fairmount Biotech Opportunities Corp.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: FFM
+UID:2c0aa063-d367-4a7e-95eb-032dbe2c41a1@2c0a.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261125
 DESCRIPTION:Company : CSTS Enterprises Inc.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
 SUMMARY:IPO: CSTS
-UID:1d6bc880-04e1-4579-a7a4-2991deb2273f@1d6b.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261119
-DESCRIPTION:Company : Anthropic\, PBC\nExchange: NASDAQ Global Select\nShares  : 980 M\nPrice   : $83.00\nSource  : Finnhub IPO Calendar
-LOCATION:NASDAQ Global Select
-SUMMARY:IPO: ANT
-UID:42cfaeb2-bfaa-4be0-a678-8dbd0acd07ae@42cf.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261125
-DESCRIPTION:Company : ALGOBIZZ Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: ALZZ
-UID:cc10bfd0-9d34-46f1-9c9e-8621c7dfd43d@cc10.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261120
-DESCRIPTION:Company : Beta FinTech Holdings Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:697c586c-a56e-4465-8a95-dd958d689e77@697c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261124
-DESCRIPTION:Company : Cafe Deco Group Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:94708fa5-9500-4b69-a2c0-7fa88483826e@9470.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261125
-DESCRIPTION:Company : SONIC LIGHTING\, INC.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:d82b9f7b-590a-40f4-ba8c-20735e6017bc@d82b.org
+UID:c17958dc-efc8-4716-b317-42fd4d7d0049@c179.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261125
 DESCRIPTION:Company : Kalohexis\, Inc.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
 SUMMARY:IPO: KHXS
-UID:a3285c45-cf70-49a8-a22f-6eee2f410db9@a328.org
+UID:fc145128-78c4-4d90-b3cc-3949340ffffa@fc14.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261120
-DESCRIPTION:Company : Tongda International Group Co.\, Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: TDHG
-UID:ebdfbfb1-cd8a-4e2d-86ef-32126d6c9321@ebdf.org
+DTSTART;VALUE=DATE:20261127
+DESCRIPTION:Company : Exxel Pharma\, INC.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:3b3f274c-24db-4101-871f-10075e3dd187@3b3f.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261125
 DESCRIPTION:Company : Indrocorp Technologies Inc.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
 SUMMARY:IPO: 
-UID:ef0b529d-8ece-4c84-a190-da34e816f571@ef0b.org
+UID:1884c4e3-6216-4e6f-b74f-f7e5c6192273@1884.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261123
-DESCRIPTION:Company : LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: LSTM
-UID:8b67b020-66f0-4452-aa8e-ebf15c5d31fc@8b67.org
+DTSTART;VALUE=DATE:20261202
+DESCRIPTION:Company : Research Alliance Corp V\nExchange: NASDAQ Capital\nShares  : 6 M\nPrice   : $10.00\nSource  : Finnhub IPO Calendar
+LOCATION:NASDAQ Capital
+SUMMARY:IPO: RACV
+UID:08a59561-8374-4afb-bb40-7b8d84612ee9@08a5.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261201
+DESCRIPTION:Company : Global Development Engineering Co Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:3e26a75f-dd24-4091-86a2-9065022c64cd@3e26.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261124
+DESCRIPTION:Company : Cafe Deco Group Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:77dfd1eb-ccd3-4c6d-9a3f-499f7cfd08b0@77df.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261124
+DESCRIPTION:Company : EarLens Corp\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: EARS
+UID:340c887e-0970-4b53-8896-bf3fada55b30@340c.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261125
+DESCRIPTION:Company : ALGOBIZZ Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: ALZZ
+UID:ec098bc2-9423-48fb-b008-1498f2ebff5f@ec09.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261203
+DESCRIPTION:Company : KINGTITAN TECHNOLOGY Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:e45fb0d3-017c-485a-a258-fb608a312ec0@e45f.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261130
 DESCRIPTION:Company : Dynamix Corp IV\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
 SUMMARY:IPO: None
-UID:da8ff51a-99b4-4b55-b8fe-542358312e89@da8f.org
+UID:8790ded0-bf23-4182-ada9-11ee0a6e749a@8790.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261123
+DESCRIPTION:Company : LIBERTYSTREAM INFRASTRUCTURE PARTNERS INC.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: LSTM
+UID:6be463f6-58a9-4e20-b89a-d71dee468819@6be4.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261120
+DESCRIPTION:Company : Tongda International Group Co.\, Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: TDHG
+UID:f2e3e81a-d14a-4d02-95a4-446f2f5725af@f2e3.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
 DESCRIPTION:Company : Football Manager SPAC Inc.\nExchange: NASDAQ Global\nShares  : 10 M\nPrice   : $10.00\nSource  : Finnhub IPO Calendar
 LOCATION:NASDAQ Global
 SUMMARY:IPO: FBLLU
-UID:3a932570-bafa-47d0-bc5d-8f5085d1febf@3a93.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261127
-DESCRIPTION:Company : Exxel Pharma\, INC.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:02053e50-088f-4b33-b191-a397749e074c@0205.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DESCRIPTION:Company : Suke Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:d91e4789-2b88-4b82-8c82-37acb5acf643@d91e.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261201
-DESCRIPTION:Company : Global Development Engineering Co Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:e10f2d00-c54e-4cbc-b9c2-a8089c8ffc37@e10f.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261124
-DESCRIPTION:Company : EarLens Corp\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: EARS
-UID:d2048d67-d364-416b-9865-a828d949cb0e@d204.org
+UID:6268364b-fadb-4e73-bffd-42df14abfec7@6268.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261120
-DESCRIPTION:Company : AOJE INC.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+DESCRIPTION:Company : Beta FinTech Holdings Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
 SUMMARY:IPO: None
-UID:4f78dea6-d56b-4554-b9eb-1973a309f4ef@4f78.org
+UID:71a803e1-f833-4985-b9f2-67e77f19fde1@71a8.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261127
 DESCRIPTION:Company : Spirit SPAC Europa Acquisition Corp\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
 SUMMARY:IPO: SSECU
-UID:270b463e-24dc-4599-9716-8347eb05735b@270b.org
+UID:3f2f81ad-48d2-47f3-b833-8f0e3923ad6b@3f2f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261120
+DESCRIPTION:Company : AOJE INC.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:64e6bb01-194c-4627-b6cc-631e8a6e5ac0@64e6.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261202
+DESCRIPTION:Company : One Universe Acquisition Corp\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:cf25f957-f837-4cc5-83e6-178680474c23@cf25.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261125
+DESCRIPTION:Company : SONIC LIGHTING\, INC.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:eb670c00-5d52-4def-b9b7-aecf6ea278f2@eb67.org
 END:VEVENT
 END:VCALENDAR
