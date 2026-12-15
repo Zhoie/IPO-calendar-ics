@@ -2,71 +2,78 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261209
-DESCRIPTION:Company : Judys Acquisition\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: JUDYU
-UID:2c5d6520-d7aa-4988-a3d6-d4f658ea05a0@2c5d.org
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261204
 DESCRIPTION:Company : Football Manager SPAC Inc.\nExchange: NASDAQ Global\nShares  : 8 M\nPrice   : $10.00\nSource  : Finnhub IPO Calendar
 LOCATION:NASDAQ Global
 SUMMARY:IPO: FBLLU
-UID:e4ce1282-f943-4f69-a9d4-3605987bfb3f@e4ce.org
+UID:4ff7aff1-a661-435a-8109-e199a9b75cad@4ff7.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261202
+DESCRIPTION:Company : Fairmount Biotech Opportunities Corp.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: FFM
+UID:e59f6b99-9cb9-4672-8d38-c539fe6e0cf3@e59f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261216
+DESCRIPTION:Company : Kartoon Studios Acquisition Corp\nExchange: NYSE\nShares  : 12 M\nPrice   : $10.00\nSource  : Finnhub IPO Calendar
+LOCATION:NYSE
+SUMMARY:IPO: KACQU
+UID:8e19a478-f0ae-46fb-8e64-eb8b454fdfd5@8e19.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Company : C&K Group Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:fe99a364-e360-4341-994a-e1bd8e236adf@fe99.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261204
+DESCRIPTION:Company : ASIA BROADBAND INC\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:cb12fd82-9d35-4a56-8f98-ff2e9c2d3912@cb12.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261202
+DESCRIPTION:Company : One Universe Acquisition Corp\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:e1c4c8c8-cf5e-434a-862e-a7d5e79594ba@e1c4.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261130
+DESCRIPTION:Company : Dynamix Corp IV\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:6db4a018-abb0-40fb-8526-03548e8d49b9@6db4.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261202
 DESCRIPTION:Company : Research Alliance Corp V\nExchange: NASDAQ Capital\nShares  : 6 M\nPrice   : $10.00\nSource  : Finnhub IPO Calendar
 LOCATION:NASDAQ Capital
 SUMMARY:IPO: RACV
-UID:da86c760-329e-4a36-8bec-9ca13a7e4e91@da86.org
+UID:5d8107b8-362f-4d8a-ba71-3cc6add1f485@5d81.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261201
 DESCRIPTION:Company : Global Development Engineering Co Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
 SUMMARY:IPO: None
-UID:52b20858-6f87-4cca-9cba-e157a42226c0@52b2.org
+UID:b39a445f-4c9d-4ca6-9c7c-249eee78589e@b39a.org
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DESCRIPTION:Company : C&K Group Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:ade3f5c5-f200-4a1f-bbb6-2e882a073bac@ade3.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261202
-DESCRIPTION:Company : Fairmount Biotech Opportunities Corp.\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: FFM
-UID:b796e885-d4ed-4b5d-975d-0c1ab53e300c@b796.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261202
-DESCRIPTION:Company : One Universe Acquisition Corp\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:cbe74b50-09f1-4d3f-a059-45b41a0296a5@cbe7.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DESCRIPTION:Company : Suke Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:f092878b-f0e6-4550-b9aa-7e5807a1e953@f092.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261130
-DESCRIPTION:Company : Dynamix Corp IV\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:755cbd7a-7744-441c-a025-f758e8abcdc6@755c.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DESCRIPTION:Company : ASIA BROADBAND INC\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: None
-UID:a16e9410-8af0-46b0-b31f-78e22750eb0d@a16e.org
+DTSTART;VALUE=DATE:20261209
+DESCRIPTION:Company : Judys Acquisition\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: JUDYU
+UID:b3519509-505d-42d0-8c07-e528ada7a9ba@b351.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261203
 DESCRIPTION:Company : KINGTITAN TECHNOLOGY Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
 SUMMARY:IPO: None
-UID:632399d2-be21-4e4b-ae93-1667387d3d13@6323.org
+UID:65530cad-a60a-4259-860c-1519839a8bcb@6553.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261130
+DESCRIPTION:Company : Suke Ltd\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: None
+UID:a2af22ed-46c3-4d75-a99b-ebb1d7616031@a2af.org
 END:VEVENT
 END:VCALENDAR
