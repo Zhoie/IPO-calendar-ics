@@ -2,22 +2,22 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261216
+DESCRIPTION:Company : Kartoon Studios Acquisition Corp\nExchange: NYSE\nShares  : 12 M\nPrice   : $10.00\nSource  : Finnhub IPO Calendar
+LOCATION:NYSE
+SUMMARY:IPO: KACQU
+UID:00f20b74-3091-4f78-8970-83b605abb55a@00f2.org
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261209
 DESCRIPTION:Company : Judys Acquisition\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
 SUMMARY:IPO: JUDYU
-UID:4e22f787-733a-444a-b641-c5a383b5623d@4e22.org
+UID:235ace6f-c799-49b2-bf59-7a07fd50b662@235a.org
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261214
 DESCRIPTION:Company : Energia Acquisition Corp\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
 SUMMARY:IPO: EACU
-UID:bbabc735-621f-4242-ab09-e77dd5beed90@bbab.org
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-DESCRIPTION:Company : Kartoon Studios Acquisition Corp\nExchange: NYSE\nShares  : 12 M\nPrice   : $10.00\nSource  : Finnhub IPO Calendar
-LOCATION:NYSE
-SUMMARY:IPO: KACQU
-UID:3446de96-b962-419a-8728-8345d1d12246@3446.org
+UID:988150d5-bcac-4357-aaf7-266e2c70cf51@9881.org
 END:VEVENT
 END:VCALENDAR
