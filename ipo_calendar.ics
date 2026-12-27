@@ -2,16 +2,16 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261214
-DESCRIPTION:Company : Energia Acquisition Corp\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
-SUMMARY:IPO: EACU
-UID:842becc9-ec12-4470-9a93-4e9f2ea61747@842b.org
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261216
 DESCRIPTION:Company : Kartoon Studios Acquisition Corp\nExchange: NYSE\nShares  : 12 M\nPrice   : $10.00\nSource  : Finnhub IPO Calendar
 LOCATION:NYSE
 SUMMARY:IPO: KACQU
-UID:13c00723-5015-4c0f-bbb1-e5fa21f956b2@13c0.org
+UID:9c0f1dfa-b943-4a39-a1f7-1aa052697803@9c0f.org
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261214
+DESCRIPTION:Company : Energia Acquisition Corp\nExchange: None\nShares  : -\nPrice   : -\nSource  : Finnhub IPO Calendar
+SUMMARY:IPO: EACU
+UID:35ae857f-23f3-4a42-9305-19d32b0a4c2c@35ae.org
 END:VEVENT
 END:VCALENDAR
